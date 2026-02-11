@@ -1,2 +1,16 @@
 # gugudan-0210
-초심플 구구단 앱
+
+심플 구구단 콘솔 앱입니다.
+
+## 실행
+
+```bash
+npm install
+npm start -- 3
+```
+
+## 테스트
+
+```bash
+npm test
+```
